@@ -1,4 +1,4 @@
-# Last synced: 2026-12-03T02:23:45Z
+# Last synced: 2026-12-06T12:55:26Z
 # SigmaOS Component Registry
 # Generated single source of truth for the multi-repository ecosystem.
 # Modelled on modular distro sub-repository architecture.
@@ -1443,7 +1443,8 @@ language = "rust"
 inspirations = "None"
 visibility = "public"
 depends_on = ["SigmaOS-system"]
-
+consolidated_into = "SigmaOS-GTK-"
+archived = true
 [[component]]
 name = "SigmaOS-setup"
 description = "Post-install setup (mac-style)"
@@ -12005,7 +12006,8 @@ category = "Office"
 language = "rust"
 visibility = "public"
 depends_on = []
-
+consolidated_into = "SigmaOS-office"
+archived = true
 [[component]]
 name = "SigmaOS-betteroffice-documents"
 description = "No GitHub description is set; component scope remains unclassified."
@@ -12015,7 +12017,8 @@ category = "Office"
 language = "rust"
 visibility = "public"
 depends_on = []
-
+consolidated_into = "SigmaOS-office"
+archived = true
 [[component]]
 name = "SigmaOS-betteroffice-slides"
 description = "No GitHub description is set; component scope remains unclassified."
@@ -12025,7 +12028,8 @@ category = "Office"
 language = "rust"
 visibility = "public"
 depends_on = []
-
+consolidated_into = "SigmaOS-office"
+archived = true
 [[component]]
 name = "SigmaOS-betteroffice-spreadsheets"
 description = "No GitHub description is set; component scope remains unclassified."
@@ -12035,7 +12039,8 @@ category = "Office"
 language = "rust"
 visibility = "public"
 depends_on = []
-
+consolidated_into = "SigmaOS-office"
+archived = true
 [[component]]
 name = "SigmaOS-binutils"
 description = "SigmaOS binutils: ar archives, ELF inspection"
@@ -12227,7 +12232,8 @@ category = "Graphics"
 language = "rust"
 visibility = "public"
 depends_on = []
-
+consolidated_into = "SigmaOS-craft-core"
+archived = true
 [[component]]
 name = "SigmaOS-craft-ani"
 description = "No GitHub description is set; component scope remains unclassified."
@@ -12237,7 +12243,8 @@ category = "Office"
 language = "rust"
 visibility = "public"
 depends_on = []
-
+consolidated_into = "SigmaOS-craft-core"
+archived = true
 [[component]]
 name = "SigmaOS-craft-animation"
 description = "No GitHub description is set; component scope remains unclassified."
@@ -12257,7 +12264,8 @@ category = "Office"
 language = "rust"
 visibility = "public"
 depends_on = []
-
+consolidated_into = "SigmaOS-craft-core"
+archived = true
 [[component]]
 name = "SigmaOS-craft-cad"
 description = "No GitHub description is set; component scope remains unclassified."
@@ -12267,7 +12275,8 @@ category = "Graphics"
 language = "rust"
 visibility = "public"
 depends_on = []
-
+consolidated_into = "SigmaOS-craft-core"
+archived = true
 [[component]]
 name = "SigmaOS-craft-craftlibs"
 description = "No GitHub description is set; component scope remains unclassified."
@@ -12277,7 +12286,8 @@ category = "Office"
 language = "rust"
 visibility = "public"
 depends_on = []
-
+consolidated_into = "SigmaOS-craft-core"
+archived = true
 [[component]]
 name = "SigmaOS-craft-deck"
 description = "No GitHub description is set; component scope remains unclassified."
@@ -12287,7 +12297,8 @@ category = "Office"
 language = "rust"
 visibility = "public"
 depends_on = []
-
+consolidated_into = "SigmaOS-craft-core"
+archived = true
 [[component]]
 name = "SigmaOS-craft-design"
 description = "No GitHub description is set; component scope remains unclassified."
@@ -12297,7 +12308,8 @@ category = "Office"
 language = "rust"
 visibility = "public"
 depends_on = []
-
+consolidated_into = "SigmaOS-craft-core"
+archived = true
 [[component]]
 name = "SigmaOS-craft-effect"
 description = "No GitHub description is set; component scope remains unclassified."
@@ -12307,7 +12319,8 @@ category = "Office"
 language = "rust"
 visibility = "public"
 depends_on = []
-
+consolidated_into = "SigmaOS-craft-core"
+archived = true
 [[component]]
 name = "SigmaOS-craft-fig"
 description = "No GitHub description is set; component scope remains unclassified."
@@ -12317,7 +12330,8 @@ category = "Office"
 language = "rust"
 visibility = "public"
 depends_on = []
-
+consolidated_into = "SigmaOS-craft-core"
+archived = true
 [[component]]
 name = "SigmaOS-craft-film"
 description = "No GitHub description is set; component scope remains unclassified."
@@ -12327,7 +12341,8 @@ category = "Office"
 language = "rust"
 visibility = "public"
 depends_on = []
-
+consolidated_into = "SigmaOS-craft-core"
+archived = true
 [[component]]
 name = "SigmaOS-craft-font"
 description = "No GitHub description is set; component scope remains unclassified."
@@ -12337,7 +12352,8 @@ category = "i18n"
 language = "rust"
 visibility = "public"
 depends_on = []
-
+consolidated_into = "SigmaOS-craft-core"
+archived = true
 [[component]]
 name = "SigmaOS-craft-grid"
 description = "No GitHub description is set; component scope remains unclassified."
@@ -12347,7 +12363,8 @@ category = "Office"
 language = "rust"
 visibility = "public"
 depends_on = []
-
+consolidated_into = "SigmaOS-craft-core"
+archived = true
 [[component]]
 name = "SigmaOS-craft-libs"
 description = "No GitHub description is set; component scope remains unclassified."
@@ -12367,7 +12384,8 @@ category = "Office"
 language = "rust"
 visibility = "public"
 depends_on = []
-
+consolidated_into = "SigmaOS-craft-core"
+archived = true
 [[component]]
 name = "SigmaOS-craft-pdf"
 description = "No GitHub description is set; component scope remains unclassified."
@@ -12377,7 +12395,8 @@ category = "Office"
 language = "rust"
 visibility = "public"
 depends_on = []
-
+consolidated_into = "SigmaOS-craft-core"
+archived = true
 [[component]]
 name = "SigmaOS-craft-photo"
 description = "No GitHub description is set; component scope remains unclassified."
@@ -12387,7 +12406,8 @@ category = "Graphics"
 language = "rust"
 visibility = "public"
 depends_on = []
-
+consolidated_into = "SigmaOS-craft-core"
+archived = true
 [[component]]
 name = "SigmaOS-craft-print"
 description = "SigmaOS craft print component"
@@ -12397,7 +12417,8 @@ category = "Printing"
 language = "rust"
 visibility = "public"
 depends_on = []
-
+consolidated_into = "SigmaOS-craft-core"
+archived = true
 [[component]]
 name = "SigmaOS-craft-sound"
 description = "SigmaOS craft sound component"
@@ -12407,7 +12428,8 @@ category = "Device Drivers"
 language = "rust"
 visibility = "public"
 depends_on = []
-
+consolidated_into = "SigmaOS-craft-core"
+archived = true
 [[component]]
 name = "SigmaOS-craft-vector"
 description = "SigmaOS component SigmaOS-craft-vector"
@@ -12417,7 +12439,8 @@ category = "Science"
 language = "rust"
 visibility = "public"
 depends_on = []
-
+consolidated_into = "SigmaOS-craft-core"
+archived = true
 [[component]]
 name = "SigmaOS-craft-voice"
 description = "SigmaOS component SigmaOS-craft-voice"
@@ -12427,7 +12450,8 @@ category = "Accessibility"
 language = "rust"
 visibility = "public"
 depends_on = []
-
+consolidated_into = "SigmaOS-craft-core"
+archived = true
 [[component]]
 name = "SigmaOS-craft-word"
 description = "SigmaOS component SigmaOS-craft-word"
@@ -12437,7 +12461,8 @@ category = "Office"
 language = "rust"
 visibility = "public"
 depends_on = []
-
+consolidated_into = "SigmaOS-craft-core"
+archived = true
 [[component]]
 name = "SigmaOS-crictl"
 description = "GitHub description is a placeholder; component scope remains unclassified."
@@ -14928,7 +14953,8 @@ category = "Office"
 language = "rust"
 visibility = "public"
 depends_on = []
-
+consolidated_into = "SigmaOS-office"
+archived = true
 [[component]]
 name = "SigmaOS-genoffice-html"
 description = "HTML parser, sanitizer, validator, and text extractor with CLI"
@@ -14938,7 +14964,8 @@ category = "Office"
 language = "rust"
 visibility = "public"
 depends_on = []
-
+consolidated_into = "SigmaOS-office"
+archived = true
 [[component]]
 name = "SigmaOS-genoffice-markdown"
 description = "Markdown to HTML converter with block parsing, inline formatting, and CLI"
@@ -14948,7 +14975,8 @@ category = "Office"
 language = "rust"
 visibility = "public"
 depends_on = []
-
+consolidated_into = "SigmaOS-office"
+archived = true
 [[component]]
 name = "SigmaOS-genoffice-pdf"
 description = "No GitHub description is set; component scope remains unclassified."
@@ -14958,7 +14986,8 @@ category = "Office"
 language = "rust"
 visibility = "public"
 depends_on = []
-
+consolidated_into = "SigmaOS-office"
+archived = true
 [[component]]
 name = "SigmaOS-genoffice-sheet"
 description = "No GitHub description is set; component scope remains unclassified."
@@ -14968,7 +14997,8 @@ category = "Office"
 language = "rust"
 visibility = "public"
 depends_on = []
-
+consolidated_into = "SigmaOS-office"
+archived = true
 [[component]]
 name = "SigmaOS-genoffice-slides"
 description = "No GitHub description is set; component scope remains unclassified."
@@ -14978,7 +15008,8 @@ category = "Office"
 language = "rust"
 visibility = "public"
 depends_on = []
-
+consolidated_into = "SigmaOS-office"
+archived = true
 [[component]]
 name = "SigmaOS-genoffice-tests"
 description = "No GitHub description is set; component scope remains unclassified."
@@ -18057,7 +18088,8 @@ languages = ["Rust"]
 dependencies = []
 public = true
 inspirations = "None"
-
+consolidated_into = "SigmaOS-command-processor"
+archived = true
 [[component]]
 name = "SigmaOS-crew-ai"
 description = "CrewAI AI framework compatibility layer for SigmaOS"
@@ -23699,7 +23731,8 @@ language = "rust"
 inspirations = "None"
 visibility = "public"
 depends_on = []
-
+consolidated_into = "SigmaOS-onlyoffice"
+archived = true
 [[component]]
 name = "SigmaOS-onlyoffice-forms"
 description = "SigmaOS OnlyOffice component - Rust implementation with AAA tests"
@@ -23710,7 +23743,8 @@ language = "rust"
 inspirations = "None"
 visibility = "public"
 depends_on = []
-
+consolidated_into = "SigmaOS-onlyoffice"
+archived = true
 [[component]]
 name = "SigmaOS-onlyoffice-pdf"
 description = "SigmaOS OnlyOffice component - Rust implementation with AAA tests"
@@ -23721,7 +23755,8 @@ language = "rust"
 inspirations = "None"
 visibility = "public"
 depends_on = []
-
+consolidated_into = "SigmaOS-onlyoffice"
+archived = true
 [[component]]
 name = "SigmaOS-onlyoffice-presentation"
 description = "onlyoffice presentation component"
@@ -23732,7 +23767,8 @@ language = "rust"
 inspirations = "None"
 visibility = "public"
 depends_on = []
-
+consolidated_into = "SigmaOS-onlyoffice"
+archived = true
 [[component]]
 name = "SigmaOS-onlyoffice-spreadsheet"
 description = "onlyoffice spreadsheet component"
@@ -23743,7 +23779,8 @@ language = "rust"
 inspirations = "None"
 visibility = "public"
 depends_on = []
-
+consolidated_into = "SigmaOS-onlyoffice"
+archived = true
 [[component]]
 name = "SigmaOS-openjpeg"
 description = "SigmaOS SigmaOS-openjpeg2 component"
@@ -23842,7 +23879,8 @@ language = "rust"
 inspirations = "None"
 visibility = "public"
 depends_on = []
-
+consolidated_into = "SigmaOS-database"
+archived = true
 [[component]]
 name = "SigmaOS-rdbms-duckdb"
 description = "SigmaOS DuckDB in-process analytics RDBMS component - Rust implementation with AAA tests"
@@ -23864,7 +23902,8 @@ language = "rust"
 inspirations = "None"
 visibility = "public"
 depends_on = []
-
+consolidated_into = "SigmaOS-database"
+archived = true
 [[component]]
 name = "SigmaOS-rdbms-postgresql"
 description = "SigmaOS PostgreSQL RDBMS component - Rust implementation with AAA tests"
@@ -23875,7 +23914,8 @@ language = "rust"
 inspirations = "None"
 visibility = "public"
 depends_on = []
-
+consolidated_into = "SigmaOS-database"
+archived = true
 [[component]]
 name = "SigmaOS-rdbms-superset"
 description = "SigmaOS RDBMS Superset - Apache Superset dashboard and chart engine"
@@ -23886,7 +23926,8 @@ language = "rust"
 inspirations = "None"
 visibility = "public"
 depends_on = []
-
+consolidated_into = "SigmaOS-database"
+archived = true
 [[component]]
 name = "SigmaOS-swaylock-effects"
 description = "SigmaOS SigmaOS-swaylock-effects component"
