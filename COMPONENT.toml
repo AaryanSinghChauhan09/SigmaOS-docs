@@ -3,3 +3,9 @@ name = "SigmaOS-docs"
 description = "User manual, installation, troubleshooting, architecture, and release guides"
 version = "0.1.0"
 tier = 2
+
+[consolidation]
+status = "consolidated"
+into = "SigmaOS-api-documentation"
+date = "2026-12-07"
+note = "Thin scaffold/placeholder consolidated into SigmaOS-api-documentation (working implementation); repo archived (reversible via unarchive)."
