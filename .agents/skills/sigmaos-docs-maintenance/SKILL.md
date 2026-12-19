@@ -1,6 +1,6 @@
 ---
 name: sigmaos-docs-maintenance
-description: Maintain SigmaOS-docs (system): User manual, installation, troubleshooting, architecture, and release guides
+description: "Maintain SigmaOS-docs (system): User manual, installation, troubleshooting, architecture, and release guides"
 ---
 
 # SigmaOS-docs Maintenance & Parity Skill
