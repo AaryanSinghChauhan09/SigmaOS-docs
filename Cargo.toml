@@ -3,7 +3,7 @@ name = "sigmaos_docs"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS docs component"
+description = "User manual, installation, troubleshooting, architecture, and release guides"
 
 [lib]
 name = "sigmaos_docs"
